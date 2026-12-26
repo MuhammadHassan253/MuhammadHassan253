@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="profile.jpg" alt="Muhammad Hassan" width="180" />
+
 # Muhammad Hassan
 
 **Computer Science · Blockchain Development · Financial Technology**

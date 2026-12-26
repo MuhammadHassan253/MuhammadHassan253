@@ -43,6 +43,6 @@ I'm a computer science student focused on blockchain technology, Solidity smart 
 
 **Always learning, always building.**
 
-[Explore my repositories](https://github.com/MuhammadHassan253?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/muhammad-hassan-383b002b3/) · [Explore my repositories](https://github.com/MuhammadHassan253?tab=repositories)
 
 </div>

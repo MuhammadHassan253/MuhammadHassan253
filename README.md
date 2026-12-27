@@ -28,7 +28,6 @@ I'm a computer science student focused on blockchain technology, Solidity smart 
 | [Blockchain World](https://github.com/MuhammadHassan253/Blockchain-World) | Smart contract experiments for parking payments, document verification, and lottery systems. | Solidity, Ethereum |
 | [CodeAlpha Blockchain Tasks](https://github.com/MuhammadHassan253/CodeAlpha_BlockchainTasks) | Internship projects covering time-locked Ether, payment distribution, and polling. | Solidity |
 | [Campus-Find](https://github.com/MuhammadHassan253/Campus-Find) | Campus lost-and-found application with Firebase integration. | Flutter, Dart, Firebase |
-| [Riwayat Couture](https://github.com/MuhammadHassan253/Riwayat-Couture-) | Full-stack fashion storefront and e-commerce APIs. | React, Express, MongoDB |
 
 ## Technical interests
 
